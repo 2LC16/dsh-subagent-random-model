@@ -1,0 +1,11 @@
+# Example DSH profile patch entry for subagent-random-model.
+# Replace the path with the absolute path to subagent-random-model.mjs on your machine.
+- insert:
+    - id: subagent-random-model
+      name: '<DSH_HOME>/profiles/<profile>/subagent-random-model.mjs'
+      config:
+        maxAttempts: 5
+        probeTimeoutMs: 10000
+        respectExplicit: true
+        toolNames:
+          - subagent
